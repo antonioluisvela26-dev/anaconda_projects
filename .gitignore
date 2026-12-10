@@ -1,0 +1,14 @@
+# Ficheros internos de Anaconda (propios de cada equipo)
+project_filebrowser.db
+*.db-journal
+
+# Copias automáticas de Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+desktop.ini
+Thumbs.db
